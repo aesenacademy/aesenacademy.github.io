@@ -1,7 +1,7 @@
 // Build 01: local learning and examination enhancements
 const types=['TWK','TIU','TKP'];
-const store=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
-const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+let store=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+let load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const extra=load('aesen-extra-lessons',[]); lessons.push(...extra);
 names.splice(0,names.length,'Beranda','Ruang Belajar','Latihan','Arena Tryout','Progres Saya','Pencarian','Admin Studio');
 const originalRender=render, originalLesson=lesson;
@@ -25,3 +25,4 @@ function searchContent(){let v=$('search').value.toLowerCase().trim();$('hits').
 function addLesson(e){e.preventDefault();const l={type:$('atype').value,title:$('atitle').value,body:$('abody').value,strategy:$('astrategy').value,example:$('aexample').value};extra.push(l);lessons.push(l);store('aesen-extra-lessons',extra);e.target.reset();$('adminmsg').textContent='Materi tersimpan di perangkat ini.'}
 function exportData(){const blob=new Blob(['const lessons='+JSON.stringify(lessons)+';\nconst bank='+JSON.stringify(bank)+';\nconst examBank='+JSON.stringify(examBank)+';'],{type:'text/javascript'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 render();
+
