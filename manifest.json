@@ -1,1 +1,1 @@
-{"name":"AESEN Academy","short_name":"AESEN","start_url":"./","display":"standalone","background_color":"#f4f4f5","theme_color":"#111111","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name": "AESEN Academy", "short_name": "AESEN", "start_url": "./", "display": "standalone", "background_color": "#f7f4ed", "theme_color": "#f7f4ed", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
