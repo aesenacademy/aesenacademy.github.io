@@ -1,1 +1,18 @@
-{"name": "AESEN Academy", "short_name": "AESEN", "start_url": "./", "display": "standalone", "background_color": "#f7f4ed", "theme_color": "#f7f4ed", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
+{
+  "name": "AESEN Academy · Belajar & Tryout SKD 2026",
+  "short_name": "AESEN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102C52",
+  "theme_color": "#102C52",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
