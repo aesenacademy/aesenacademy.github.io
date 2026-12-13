@@ -1,0 +1,125 @@
+/* AESEN layout fixes. Loaded after the original theme styles. */
+html body #peta #groups {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 28px !important;
+  align-items: start;
+  width: 100%;
+  min-width: 0;
+}
+
+html body #peta #groups > .grp {
+  width: 100%;
+  min-width: 0;
+  margin: 0 !important;
+}
+
+html body #peta #groups .grp-h {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 0 0 12px;
+}
+
+html body #peta #groups .grp-h h2,
+html body #peta #groups .grp-h p {
+  margin: 0 !important;
+  min-width: 0;
+  line-height: 1.4;
+}
+
+html body #peta #groups .lgrid-home {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)) !important;
+  gap: 14px !important;
+  align-items: stretch;
+  min-width: 0;
+}
+
+html body #peta #groups .lcard {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  min-height: 82px !important;
+  height: auto !important;
+  padding: 14px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  text-align: left;
+  overflow: hidden;
+}
+
+html body #peta #groups .lcard .ic {
+  flex: 0 0 44px !important;
+  width: 44px !important;
+  height: 44px !important;
+  margin: 0 !important;
+}
+
+html body #peta #groups .lcard .ic svg,
+html body #peta #groups .lcard .ic img {
+  max-width: 26px;
+  max-height: 26px;
+}
+
+html body #peta #groups .lcard .tx {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+html body #peta #groups .lcard .tx strong {
+  display: block;
+  font-size: calc(16px * var(--fs, 1)) !important;
+  line-height: 1.35 !important;
+  font-weight: 700;
+  letter-spacing: normal;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  word-break: normal !important;
+}
+
+html body #peta #groups .lcard .tx small {
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+
+html body #peta #groups .lcard em {
+  flex: 0 0 auto;
+  font-size: 12px;
+}
+
+/* Clear old promotional blocks and the obsolete logo watermark. */
+html body #peta a.bk-line.bk-line[href],
+html body #promoEnd a.bk-line.bk-line[href] {
+  display: none !important;
+}
+
+html body::after {
+  display: none !important;
+}
+
+html body #peta #promoEnd {
+  margin-top: 0 !important;
+  gap: 8px !important;
+}
+
+@media (max-width: 600px) {
+  html body #peta #groups {
+    gap: 22px !important;
+  }
+  html body #peta #groups .lgrid-home {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+  }
+  html body #peta #groups .lcard {
+    min-height: 72px !important;
+    padding: 12px !important;
+  }
+}

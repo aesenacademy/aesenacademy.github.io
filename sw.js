@@ -1,5 +1,5 @@
-const VERSION = 'aesen-v4-local-1';
-const CORE = ['./','index.html','manifest.json','icon.svg','transfer-config.js','aesen-transfer.js'];
+const VERSION = 'aesen-v4-layout-2';
+const CORE = ['./','index.html','manifest.json','icon.svg','transfer-config.js','aesen-transfer.js','aesen-layout.css'];
 self.addEventListener('install', event => event.waitUntil(
   caches.open(VERSION).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())
 ));
